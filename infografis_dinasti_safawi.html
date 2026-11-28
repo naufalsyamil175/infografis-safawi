@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dinasti Safawi — Rise, Golden Age & Decline</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+:root{--ink:#101313;--emerald:#182522;--gold:#D8AD65;--red:#A64D3D;--ivory:#F4EFE5;--muted:#b9b5a9;--line:rgba(216,173,101,.28)}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--ink);color:var(--ivory);font-family:'DM Sans',sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.14;background-image:radial-gradient(rgba(244,239,229,.28) .55px,transparent .55px);background-size:5px 5px;mix-blend-mode:soft-light;z-index:5}
+.deck{height:100dvh;width:100vw;position:relative;overflow:hidden}.slide{position:absolute;inset:0;padding:clamp(26px,5vw,76px) clamp(24px,6vw,96px) 86px;display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateX(3%);transition:opacity .65s ease,transform .75s cubic-bezier(.2,.75,.2,1),visibility .65s;overflow:hidden;background:var(--ink)}
+.slide.active{opacity:1;visibility:visible;transform:translateX(0);z-index:2}.slide:after{content:"";position:absolute;inset:18px;border:1px solid rgba(216,173,101,.12);pointer-events:none}
+.kicker{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:12px}.kicker:before{content:"";width:32px;height:1px;background:var(--gold)}
+h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;letter-spacing:-.035em}h2{font-size:clamp(35px,5vw,68px);line-height:1.02;margin:16px 0 18px}h3{font-size:clamp(20px,2.3vw,30px);line-height:1.1;margin-bottom:10px}.lead{font-size:clamp(14px,1.35vw,18px);line-height:1.7;color:#d6d0c3;max-width:650px}.gold{color:var(--gold)}.red{color:#d17b68}.muted{color:var(--muted)}.smallcaps{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}.rule{height:1px;background:var(--line);width:100%;margin:16px 0}.num{font-family:'Playfair Display',serif;color:var(--gold);font-size:clamp(42px,6vw,76px);line-height:.9}.micro{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+/* cover */
+.cover{background:radial-gradient(ellipse at 73% 44%,#284238 0%,#182522 29%,#101313 70%)}
+.cover-art{position:absolute;right:-1%;top:0;width:62%;height:100%;opacity:.92}
+.cover-copy{position:relative;z-index:1;margin:auto 0;max-width:720px}.cover h1{font-size:clamp(62px,10.5vw,150px);line-height:.82;letter-spacing:-.065em;margin:24px 0 26px;text-shadow:0 8px 40px #000}.cover h1 span{display:block;color:var(--gold);font-size:.57em;letter-spacing:.04em;margin-top:18px}.subtitle{font-size:clamp(12px,1.3vw,17px);letter-spacing:.22em;text-transform:uppercase;color:#e2dbce}.period{display:flex;align-items:center;gap:16px;margin-top:42px;color:var(--gold);font-size:13px;letter-spacing:.2em}.period:before{content:"";width:62px;height:1px;background:var(--gold)}
+/* origin */
+.origin{background:linear-gradient(110deg,#101313 0 48%,#182522 48% 100%)}
+.origin-grid{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;flex:1;min-height:0}.origin-copy{max-width:620px}.origin-list{margin-top:28px;border-top:1px solid var(--line)}.origin-item{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:clamp(12px,1.05vw,14px);line-height:1.45;color:#d6d0c3}.origin-item b{font-family:'Playfair Display';font-size:21px;color:var(--gold);font-weight:500}.map-panel{position:relative;height:min(62vh,560px);min-height:330px;display:flex;align-items:center;justify-content:center}.map-panel svg{width:100%;height:100%;max-height:560px}.map-caption{position:absolute;bottom:7%;left:8%;font-size:10px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+/* timeline */
+.timeline{background:linear-gradient(145deg,#182522,#101313 70%)}.timeline-head{display:flex;justify-content:space-between;align-items:end;gap:20px}.timeline-head .lead{max-width:340px;font-size:13px}.timeline-track{position:relative;flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;gap:20px 26px;margin-top:22px;padding:24px 0 10px}.timeline-track:before{content:"";position:absolute;left:2%;right:2%;top:50%;height:1px;background:linear-gradient(90deg,var(--gold),var(--red));opacity:.7}.event{position:relative;padding:18px 16px 12px 0;max-width:250px}.event:nth-child(n+5){align-self:start}.event:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px rgba(216,173,101,.12);top:calc(100% + 5px);left:0}.event:nth-child(n+5):before{top:-19px}.event:nth-child(n+5){padding-top:8px}.event .year{font-family:'Playfair Display';font-size:clamp(23px,2.7vw,36px);color:var(--gold)}.event:nth-child(n+5) .year{color:#d17b68}.event p{font-size:12px;line-height:1.45;color:#d6d0c3;margin:8px 0 0}.event .tag{font-size:9px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted)}
+/* golden age */
+.golden{background:radial-gradient(ellipse at 90% 12%,#2b493c 0%,#182522 33%,#101313 76%)}
+.golden-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:5vw;flex:1;min-height:0;align-items:center}.golden-aside{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;padding:18px 0}.golden-aside .big-years{font-family:'Playfair Display';font-size:clamp(42px,6vw,82px);line-height:.88;color:var(--gold)}.golden-aside .big-years small{display:block;font:600 10px 'DM Sans';letter-spacing:.22em;margin-top:14px;color:var(--muted)}.five{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}.pillar{position:relative;padding:14px 0 14px 18px;border-left:1px solid var(--gold);min-height:112px}.pillar:last-child{grid-column:span 2;max-width:70%}.pillar .idx{font-size:9px;color:var(--gold);letter-spacing:.2em}.pillar h3{font-size:clamp(17px,1.8vw,23px);margin:5px 0}.pillar p{font-size:11px;line-height:1.5;color:#c9c4b8;margin:0}.golden-art{position:absolute;right:-8%;bottom:-18%;width:42%;opacity:.11;pointer-events:none}
+/* isfahan */
+.isfahan{background:#101313}.city-art{position:absolute;inset:0 0 0 36%;width:64%;height:100%;opacity:.83}.isfahan-content{position:relative;z-index:1;max-width:58%;display:flex;flex-direction:column;height:100%}.isfahan h2{max-width:600px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;margin-top:auto;margin-bottom:20px;max-width:590px}.stat{border-top:1px solid var(--gold);padding-top:10px}.stat strong{font-family:'Playfair Display';font-weight:500;font-size:clamp(42px,5.3vw,72px);line-height:1;color:var(--gold)}.stat span{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#d4cfc3;margin-top:7px}.city-note{max-width:410px;font-size:12px;line-height:1.6;color:#d4cfc3;margin-top:8px}
+/* decline */
+.decline{background:radial-gradient(ellipse at 75% 70%,#3a211e 0%,#201917 34%,#101313 75%)}.decline:before{content:"";position:absolute;right:0;bottom:0;width:56%;height:80%;opacity:.14;background:repeating-linear-gradient(135deg,transparent 0 16px,#A64D3D 17px 18px)}.decline-grid{display:grid;grid-template-columns:1fr 1fr;gap:5vw;flex:1;align-items:center;position:relative}.cause{padding:20px 0;border-top:1px solid rgba(216,173,101,.28)}.cause h3{display:flex;align-items:center;gap:12px}.cause h3:before{content:"";width:8px;height:8px;background:var(--red);transform:rotate(45deg)}.cause ul{padding:0 0 0 18px;margin:12px 0;color:#d6d0c3;font-size:clamp(11px,1vw,13px);line-height:1.8}.fall{grid-column:1/-1;display:flex;align-items:center;gap:24px;padding:16px 22px;background:rgba(166,77,61,.16);border-left:2px solid var(--red);margin-top:4px}.fall strong{font-family:'Playfair Display';font-size:clamp(38px,5vw,64px);color:#d17b68}.fall p{margin:0;font-size:12px;line-height:1.5;color:#e0d7cb}
+/* ending */
+.ending{background:radial-gradient(ellipse at 50% 48%,#284238 0%,#182522 35%,#101313 76%);text-align:center;align-items:center;justify-content:center}.ending-art{position:absolute;inset:0;width:100%;height:100%;opacity:.19}.ending .kicker{justify-content:center}.ending h2{font-size:clamp(80px,15vw,190px);line-height:.8;color:var(--gold);margin:30px 0 18px}.ending h2 span{display:block;font-size:.18em;letter-spacing:.2em;color:var(--ivory);margin-top:25px}.ending .summary{max-width:650px;font-size:clamp(13px,1.35vw,17px);line-height:1.7;color:#d8d1c5;margin:12px auto 26px}.quote{font-family:'Playfair Display';font-size:clamp(17px,2vw,26px);line-height:1.5;max-width:900px;color:var(--ivory);font-style:italic}.quote:before,.quote:after{color:var(--gold);font-size:1.6em}.source-note{position:absolute;bottom:90px;font-size:9px;letter-spacing:.12em;color:#a9a497;text-transform:uppercase}
+/* controls */
+.hud{position:fixed;z-index:10;left:0;right:0;bottom:0;height:68px;padding:0 clamp(18px,4vw,58px);display:flex;align-items:center;gap:20px;background:linear-gradient(0deg,rgba(8,10,10,.98),rgba(8,10,10,.8));border-top:1px solid rgba(216,173,101,.16)}
+.brand{font-family:'Playfair Display';font-size:13px;letter-spacing:.08em;color:var(--gold);white-space:nowrap}.progress{height:2px;background:#45443e;flex:1;max-width:300px}.progress i{display:block;height:100%;width:14.285%;background:var(--gold);transition:width .45s}.dots{display:flex;gap:9px;align-items:center}.dot{width:6px;height:6px;border-radius:50%;border:1px solid #8b806b;background:transparent;padding:0;cursor:pointer;transition:.25s}.dot.active{background:var(--gold);width:20px;border-radius:5px;border-color:var(--gold)}.counter{font-size:10px;letter-spacing:.16em;color:var(--muted);white-space:nowrap}.nav{display:flex;gap:8px;margin-left:auto}.nav button{width:36px;height:36px;border:1px solid rgba(216,173,101,.4);background:transparent;color:var(--ivory);font-size:17px;cursor:pointer;transition:.2s}.nav button:hover{background:var(--gold);color:var(--ink)}.nav button:disabled{opacity:.25;cursor:default}
+.source-strip{position:absolute;left:clamp(24px,6vw,96px);bottom:88px;font-size:9px;letter-spacing:.12em;color:#aaa597;text-transform:uppercase;z-index:1}
+@media(max-width:760px){
+ .slide{padding:34px 25px 82px}.slide:after{inset:9px}
+ .cover-art{width:100%;opacity:.38;right:-20%;}.cover-copy{margin:auto 0}.cover h1{font-size:clamp(64px,17vw,110px)}
+ .origin{background:linear-gradient(180deg,#101313 0 54%,#182522 54%)}.origin-grid{grid-template-columns:1fr;gap:0}.origin h2{font-size:42px;margin:12px 0}.origin-item{padding:8px 0;font-size:11px}.origin-list{margin-top:12px}.map-panel{height:25vh;min-height:130px;margin-top:-5px}.map-caption{bottom:0}
+ .timeline-head{display:block}.timeline-head .lead{font-size:11px}.timeline h2{font-size:39px}.timeline-track{grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);gap:3px 16px;margin-top:8px;padding:4px 0}.timeline-track:before{left:5px;right:auto;top:0;bottom:0;width:1px;height:auto;background:linear-gradient(var(--gold),var(--red))}.event,.event:nth-child(n+5){padding:5px 0 5px 20px;align-self:center}.event:before,.event:nth-child(n+5):before{top:15px;left:1px;width:7px;height:7px}.event .year{font-size:23px}.event p{font-size:10px;margin-top:3px}.event .tag{font-size:8px}
+ .golden-layout{grid-template-columns:1fr;gap:8px}.golden-aside{padding:0;display:block}.golden-aside .big-years{font-size:44px}.golden-aside .big-years small{display:inline;margin-left:10px}.golden h2{font-size:39px;margin:8px 0}.five{gap:8px 14px}.pillar{min-height:90px;padding:9px 0 8px 12px}.pillar h3{font-size:17px}.pillar p{font-size:10px}.pillar:last-child{max-width:100%}
+ .city-art{inset:25% -10% 0 0;width:110%;height:75%;opacity:.48}.isfahan-content{max-width:100%}.isfahan h2{font-size:42px;max-width:340px}.isfahan .lead{max-width:330px;font-size:12px}.stats{margin-top:auto;max-width:320px;gap:12px 22px}.stat strong{font-size:46px}.stat span{font-size:8px}.city-note{font-size:10px;max-width:300px}
+ .decline h2{font-size:40px}.decline-grid{grid-template-columns:1fr 1fr;gap:10px 18px}.cause{padding:12px 0}.cause h3{font-size:18px}.cause ul{font-size:10px;line-height:1.55;padding-left:13px}.fall{padding:10px 12px;gap:12px}.fall strong{font-size:36px}.fall p{font-size:10px}
+ .ending h2{font-size:100px}.ending .summary{font-size:12px}.quote{font-size:17px}.source-note{bottom:80px;font-size:7px}
+ .hud{height:62px;gap:11px;padding:0 14px}.brand{display:none}.progress{max-width:none}.dots{gap:6px}.dot{width:5px;height:5px}.dot.active{width:14px}.counter{font-size:9px}.nav button{width:31px;height:31px}
+ .source-strip{display:none}
+}
+@media(max-width:390px){.origin h2,.timeline h2,.golden h2,.isfahan h2,.decline h2{font-size:35px}.origin-item{font-size:10px}.map-panel{min-height:115px}.pillar p{font-size:9px}.event p{font-size:9px}.cause ul{font-size:9px}}
+</style>
+</head>
+<body>
+<main class="deck" aria-label="Presentasi Dinasti Safawi">
+<section class="slide cover active" data-title="Cover">
+<svg class="cover-art" viewBox="0 0 900 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="dome" x2="0" y2="1"><stop stop-color="#D8AD65"/><stop offset="1" stop-color="#567365"/></linearGradient><pattern id="tile" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M11 0L22 11 11 22 0 11Z" fill="none" stroke="#D8AD65" stroke-opacity=".4"/></pattern></defs>
+<circle cx="570" cy="380" r="280" fill="none" stroke="#D8AD65" stroke-opacity=".15"/><circle cx="570" cy="380" r="240" fill="none" stroke="#D8AD65" stroke-opacity=".12"/>
+<path d="M260 740V560h90V470h48V370q0-190 172-250 172 60 172 250v100h48v90h85v180Z" fill="url(#dome)" opacity=".9"/>
+<path d="M398 470q0-190 172-250 172 60 172 250Z" fill="url(#tile)" stroke="#D8AD65" stroke-width="3"/>
+<path d="M570 220v-70m-15 0h30m-15-28v28" stroke="#D8AD65" stroke-width="5" fill="none"/>
+<path d="M300 740V580h70v-90h70v250M700 740V490h70v90h70v160" fill="#101313" stroke="#D8AD65" stroke-opacity=".6" stroke-width="3"/>
+<g fill="#101313" stroke="#D8AD65" stroke-opacity=".65" stroke-width="3"><path d="M440 740V620q0-65 65-65t65 65v120Z"/><path d="M615 740V625q0-52 42-52t42 52v115Z"/><path d="M285 740V630q0-48 40-48t40 48v110Z"/></g>
+<path d="M0 740H900V900H0Z" fill="#101313"/><path d="M0 740H900" stroke="#D8AD65" stroke-width="2" opacity=".6"/>
+<g fill="none" stroke="#D8AD65" stroke-opacity=".5"><path d="M20 820l45-45 45 45-45 45Z M110 820l45-45 45 45-45 45Z M200 820l45-45 45 45-45 45Z M290 820l45-45 45 45-45 45Z M380 820l45-45 45 45-45 45Z M470 820l45-45 45 45-45 45Z M560 820l45-45 45 45-45 45Z M650 820l45-45 45 45-45 45Z M740 820l45-45 45 45-45 45Z"/></g>
+</svg>
+<div class="cover-copy">
+<div class="kicker">Sebuah dokumenter sejarah · Persia</div>
+<h1>DINASTI<span>SAFAWI</span></h1>
+<div class="subtitle">Rise · Golden Age · Decline of Persian Empire</div>
+<div class="period">1501 — 1736 M</div>
+</div>
+<div class="source-strip">SEJARAH · KEKUASAAN · PERADABAN</div>
+</section>
+
+<section class="slide origin" data-title="Asal-usul">
+<div class="kicker">01 / Lahirnya sebuah dinasti</div>
+<div class="origin-grid">
+<div class="origin-copy">
+<h2>Dari tarekat<br>menjadi <span class="gold">imperium</span></h2>
+<p class="lead">Safawi bermula sebagai gerakan tarekat di Ardabil. Dalam perjalanan panjang, pengaruh keagamaan itu berubah menjadi kekuatan politik yang membentuk Persia.</p>
+<div class="origin-list">
+<div class="origin-item"><b>01</b><span><strong>Syeikh Safi al-Din Ishak</strong> (1252–1334) mendirikan tarekat Safawiyah di Ardabil, Azerbaijan.</span></div>
+<div class="origin-item"><b>02</b><span>Pengaruh tarekat meluas; pada abad ke-15 gerakan Safawi semakin terlibat dalam politik Persia.</span></div>
+<div class="origin-item"><b>03</b><span><strong>Qizilbash</strong> — pasukan pendukung berserban merah — menjadi kekuatan militer penting bagi gerakan.</span></div>
+<div class="origin-item"><b>04</b><span>Pada <strong>1501 M</strong>, Ismail merebut Tabriz, memproklamasikan diri sebagai Syah Ismail I, dan menetapkan Syiah Itsna 'Asyariyah sebagai mazhab resmi.</span></div>
+</div>
+</div>
+<div class="map-panel">
+<svg viewBox="0 0 600 520" role="img" aria-label="Peta ilustratif kawasan Persia dan Ardabil">
+<defs><pattern id="mapgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#D8AD65" stroke-opacity=".1"/></pattern></defs>
+<rect width="600" height="520" fill="url(#mapgrid)"/>
+<path d="M90 120l65-38 82 22 42-35 90 28 40 70 82 42-26 74 28 68-77 45-58-21-42 53-73-25-39-66-71-15-35-75-57-52Z" fill="#294438" stroke="#D8AD65" stroke-width="2"/>
+<path d="M150 165l75-28 42 18 50-20 55 44-15 60-50 35-12 75-55 20-42-55-58-25-25-64Z" fill="#D8AD65" fill-opacity=".12" stroke="#D8AD65" stroke-dasharray="5 6"/>
+<path d="M270 210l18-12 15 12-8 18-18 1Z" fill="#D8AD65"/><circle cx="293" cy="216" r="7" fill="#D8AD65"/><circle cx="293" cy="216" r="18" fill="none" stroke="#D8AD65" stroke-opacity=".5"/>
+<path d="M293 216L415 112" stroke="#D8AD65" stroke-width="1.5"/><text x="422" y="108" fill="#D8AD65" font-size="15" letter-spacing="2">ARdABIL</text>
+<text x="252" y="265" fill="#F4EFE5" font-family="Georgia" font-size="24" letter-spacing="3">PERSIA</text>
+<text x="38" y="490" fill="#b9b5a9" font-size="10" letter-spacing="2">PETA SKEMATIS · BUKAN BATAS POLITIK PRESISI</text>
+<path d="M80 380l45-45m-45 0l45 45" stroke="#D8AD65" stroke-opacity=".35"/>
+</svg>
+<div class="map-caption">Ardabil · Tabriz · Persia</div>
+</div>
+</div>
+</section>
+
+<section class="slide timeline" data-title="Perjalanan kekuasaan">
+<div class="kicker">02 / Garis waktu kekuasaan</div>
+<div class="timeline-head"><h2>173 tahun<br><span class="gold">perubahan</span></h2><p class="lead">Dari proklamasi Ismail I hingga pengambilalihan kekuasaan oleh Nadir Khan.</p></div>
+<div class="timeline-track">
+<div class="event"><div class="tag">Pendirian</div><div class="year">1501</div><p>Syah Ismail I mendirikan Dinasti Safawi setelah merebut Tabriz.</p></div>
+<div class="event"><div class="tag">Konsolidasi</div><div class="year">1524–1576</div><p>Masa pemerintahan Tahmasp I.</p></div>
+<div class="event"><div class="tag">Puncak kejayaan</div><div class="year">1588–1629</div><p>Syah Abbas I membawa Safawi ke masa keemasan.</p></div>
+<div class="event"><div class="tag">Gejolak</div><div class="year">1709</div><p>Pemberontakan bangsa Afghan dipimpin Mir Vays.</p></div>
+<div class="event"><div class="tag">Kejatuhan ibu kota</div><div class="year">1722</div><p>Isfahan jatuh ke tangan Mir Mahmud; Syah Husein menyerah.</p></div>
+<div class="event"><div class="tag">Pemulihan sementara</div><div class="year">1726</div><p>Tahmasb II dan Nadir Khan memukul pasukan Afghan.</p></div>
+<div class="event"><div class="tag">Pergantian kuasa</div><div class="year">1732</div><p>Nadir Khan menggulingkan Tahmasb II.</p></div>
+<div class="event"><div class="tag">Akhir dinasti</div><div class="year">1736</div><p>Nadir Khan memproklamasikan diri sebagai penguasa Persia.</p></div>
+</div>
+</section>
+
+<section class="slide golden" data-title="Masa kejayaan">
+<div class="kicker">03 / Golden age · Syah Abbas I</div>
+<h2>Ketika Persia<br><span class="gold">mencapai puncak</span></h2>
+<div class="golden-layout">
+<div class="golden-aside">
+<div><div class="big-years">1588—<br>1629<small>MASA PEMERINTAHAN SYAH ABBAS I</small></div></div>
+<p class="lead">Stabilitas politik menjadi landasan bagi kemajuan perdagangan, tradisi keilmuan, dan kebudayaan.</p>
+<div class="micro">Lima wajah kemajuan Safawi</div>
+</div>
+<div class="five">
+<div class="pillar"><div class="idx">01 / NEGARA</div><h3>Politik & militer</h3><p>Memperkuat pemerintahan, membentuk pasukan baru, menjaga stabilitas, dan merebut kembali sejumlah wilayah.</p></div>
+<div class="pillar"><div class="idx">02 / NIAGA</div><h3>Ekonomi</h3><p>Perdagangan sutra dan jalur laut berkembang; Bandar Abbas menjadi pelabuhan penting. Pertanian menambah pendapatan.</p></div>
+<div class="pillar"><div class="idx">03 / GAGASAN</div><h3>Ilmu pengetahuan</h3><p>Tradisi filsafat dan keilmuan tumbuh. Tokohnya antara lain Baha al-Din al-Syirazi dan Sadr al-Din al-Syirazi.</p></div>
+<div class="pillar"><div class="idx">04 / KEYAKINAN</div><h3>Keagamaan</h3><p>Syiah Itsna 'Asyariyah menguat sebagai mazhab resmi; kajian keislaman dan ijtihad berkembang.</p></div>
+<div class="pillar"><div class="idx">05 / ESTETIKA</div><h3>Seni & arsitektur</h3><p>Keramik, karpet, kerajinan, masjid, jembatan, istana, dan taman memperkaya wajah kota Persia.</p></div>
+</div>
+</div>
+<svg class="golden-art" viewBox="0 0 500 500" aria-hidden="true"><path d="M40 500V280Q40 40 250 0q210 40 210 280v220" fill="none" stroke="#D8AD65" stroke-width="4"/><path d="M90 500V290Q90 100 250 55q160 45 160 235v210" fill="none" stroke="#D8AD65" stroke-width="2"/><path d="M150 500V300Q150 150 250 120q100 30 100 180v200" fill="none" stroke="#D8AD65" stroke-width="2"/><path d="M40 300H460M90 370H410M150 440H350" stroke="#D8AD65" stroke-width="2"/></svg>
+</section>
+
+<section class="slide isfahan" data-title="Isfahan">
+<svg class="city-art" viewBox="0 0 900 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><pattern id="orn" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M17 0L34 17 17 34 0 17Z M17 6L28 17 17 28 6 17Z" fill="none" stroke="#D8AD65" stroke-opacity=".5"/></pattern></defs>
+<circle cx="520" cy="370" r="280" fill="none" stroke="#D8AD65" stroke-opacity=".2"/><path d="M160 800V440h100V360h60V270q0-175 160-230 160 55 160 230v90h60v80h100v360Z" fill="#1b2b25" stroke="#D8AD65" stroke-width="3"/>
+<path d="M320 360q0-175 160-230 160 55 160 230Z" fill="url(#orn)" stroke="#D8AD65" stroke-width="4"/>
+<path d="M480 130V65m-15 0h30" stroke="#D8AD65" stroke-width="4"/>
+<path d="M180 800V520q0-60 48-60t48 60v280M640 800V520q0-60 48-60t48 60v280" fill="#101313" stroke="#D8AD65" stroke-width="3"/>
+<path d="M405 800V640q0-75 75-75t75 75v160Z" fill="#101313" stroke="#D8AD65" stroke-width="3"/>
+<path d="M0 800H900" stroke="#D8AD65" stroke-width="3"/><g fill="none" stroke="#D8AD65" stroke-opacity=".6"><path d="M0 690h900M0 730h900M0 770h900"/></g>
+<g fill="#D8AD65" opacity=".5"><circle cx="480" cy="420" r="5"/><circle cx="480" cy="460" r="5"/><circle cx="480" cy="500" r="5"/></g>
+</svg>
+<div class="isfahan-content">
+<div class="kicker">04 / Kota yang menjadi mahkota</div>
+<h2>ISFAHAN<br><span class="gold">Kota kemegahan</span></h2>
+<p class="lead">Di bawah Syah Abbas I, Isfahan berkembang menjadi ibu kota yang dihiasi masjid, akademi, penginapan, pemandian, istana, jembatan, dan taman.</p>
+<div class="stats">
+<div class="stat"><strong>162</strong><span>Masjid</span></div>
+<div class="stat"><strong>48</strong><span>Akademi</span></div>
+<div class="stat"><strong>1.802</strong><span>Penginapan</span></div>
+<div class="stat"><strong>273</strong><span>Pemandian umum</span></div>
+</div>
+<p class="city-note">Dua mahakarya yang menandai estetika Safawi: Masjid Shah dan Masjid Syaikh Lutfullah. Arsitektur kota mempertemukan keindahan, keterampilan bangunan, dan nilai spiritual.</p>
+</div>
+</section>
+
+<section class="slide decline" data-title="Kemunduran">
+<div class="kicker">05 / Retaknya fondasi imperium</div>
+<h2>Dari kemegahan<br>menuju <span class="red">keruntuhan</span></h2>
+<div class="decline-grid">
+<div class="cause"><div class="smallcaps">Tekanan dari dalam</div><h3>Faktor internal</h3><ul><li>Lemahnya kepemimpinan penerus Syah Abbas I.</li><li>Perebutan kekuasaan dan konflik internal.</li><li>Menurunnya mutu serta loyalitas pasukan Ghullam.</li><li>Dekadensi moral sebagian penguasa.</li><li>Kurangnya kecakapan sebagian tokoh pemerintahan.</li></ul></div>
+<div class="cause"><div class="smallcaps red">Tekanan dari luar</div><h3>Faktor eksternal</h3><ul><li>Konflik berkepanjangan dengan Turki Utsmani.</li><li>Pemberontakan dan serangan bangsa Afghan.</li><li>Wilayah melepaskan diri dan kendali pusat melemah.</li></ul></div>
+<div class="fall"><strong>1722</strong><p><b>Isfahan jatuh.</b> Setelah pemberontakan Afghan meluas, Mir Mahmud menduduki ibu kota. Syah Husein menyerah pada Oktober 1722 M — titik balik kehancuran Safawi.</p></div>
+</div>
+</section>
+
+<section class="slide ending" data-title="Akhir & warisan">
+<svg class="ending-art" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#D8AD65" stroke-width="1.2"><circle cx="500" cy="390" r="330"/><circle cx="500" cy="390" r="290"/><circle cx="500" cy="390" r="250"/><path d="M500 40L850 390 500 740 150 390Z M500 100L790 390 500 680 210 390Z M500 150L740 390 500 630 260 390Z"/><path d="M500 40V740M150 390H850M253 143L747 637M747 143L253 637"/></g><path d="M330 800V490q0-170 170-230 170 60 170 230v310" fill="#182522" stroke="#D8AD65" stroke-width="2" opacity=".8"/></svg>
+<div class="kicker">06 / 8 Maret 1736 · Penutup sebuah era</div>
+<h2>1736<span>AKHIR DINASTI SAFAWI</span></h2>
+<p class="summary">Pada 8 Maret 1736, Nadir Khan memproklamasikan dirinya sebagai penguasa Persia. Kekuasaan Dinasti Safawi resmi berakhir — tetapi jejaknya tetap membentuk sejarah Persia.</p>
+<p class="quote">“Kejayaan sebuah peradaban tidak hanya ditentukan oleh kekuatan yang membangunnya, tetapi juga oleh kemampuan generasi penerus dalam mempertahankannya.”</p>
+<div class="source-note">Warisan: identitas Syiah · seni · arsitektur · ilmu pengetahuan · Isfahan</div>
+</section>
+</main>
+<nav class="hud" aria-label="Navigasi presentasi">
+<div class="brand">SAFAWI / 1501—1736</div>
+<div class="progress" aria-label="Progres presentasi"><i id="bar"></i></div>
+<div class="dots" id="dots" aria-label="Pilih slide"></div>
+<div class="counter" id="counter">01 / 07</div>
+<div class="nav"><button id="prev" aria-label="Slide sebelumnya" title="Sebelumnya">←</button><button id="next" aria-label="Slide selanjutnya" title="Selanjutnya">→</button></div>
+</nav>
+<script>
+(()=> {
+ const slides=[...document.querySelectorAll('.slide')], dots=document.getElementById('dots'), bar=document.getElementById('bar'), counter=document.getElementById('counter'), prev=document.getElementById('prev'), next=document.getElementById('next');
+ let current=0;
+ slides.forEach((s,i)=>{const b=document.createElement('button');b.className='dot'+(i===0?' active':'');b.setAttribute('aria-label',`Buka slide ${i+1}: ${s.dataset.title}`);b.title=s.dataset.title;b.addEventListener('click',()=>show(i));dots.appendChild(b)});
+ function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>{s.classList.toggle('active',i===current);s.setAttribute('aria-hidden',i===current?'false':'true')});[...dots.children].forEach((d,i)=>d.classList.toggle('active',i===current));bar.style.width=((current+1)/slides.length*100)+'%';counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');prev.disabled=current===0;next.disabled=current===slides.length-1;document.title=slides[current].dataset.title+' — Dinasti Safawi'}
+ prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));
+ document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();show(current+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(current-1)}if(e.key==='Home')show(0);if(e.key==='End')show(slides.length-1)});
+ let x0=null;document.addEventListener('touchstart',e=>{x0=e.changedTouches[0].clientX},{passive:true});document.addEventListener('touchend',e=>{if(x0===null)return;let dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>65)show(current+(dx<0?1:-1));x0=null},{passive:true});
+ show(0);
+})();
+</script>
+</body>
+</html>
